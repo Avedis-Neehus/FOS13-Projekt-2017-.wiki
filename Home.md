@@ -10,23 +10,23 @@ Hier steht was schon geschafft ist und was noch getan werden muss.
 
 ## Zu implementieren
 1. Einfach
-* Instanzieren der einfachen Aufgabentypen (wie bei add im code.)
-* Design der Oberflächenelemente
-* Aufgabenklasse eine mix_operatoren Methode hinzufügen
+* Instanzieren der einfachen Aufgabentypen (wie bei add im code.) 
+* Design der Oberflächenelemente                                  (Leon,Enrique)
+* Aufgabenklasse eine mix_operatoren Methode hinzufügen           (David)
 
 2. Weniger einfach
-* Implementierung der Schwierigkeitsstufen. 
-* Testsystem
-* Time Attack Modus
-* Anzeigen der Ergebnisse
+* Implementierung der Schwierigkeitsstufen.                       (Dariush, Trotzky)
+* Testsystem                                                      (Judith)
+* Time Attack Modus                                               (David)
+* Anzeigen der Ergebnisse                                         (Enrique, Leon)
 
 3. Komplizierter
-* Speichersystem und Statistiken
-* Neuer Aufgabentyp: Brüche
-* Neuer Aufgabentyp: Terme und Gleichungen
+* Speichersystem und Statistiken                                  (Sandro, Jonathan)
+* Neuer Aufgabentyp: Brüche                                       (Malcolm, Raúl)
+* Neuer Aufgabentyp: Terme und Gleichungen                        (Joubin)
 
 4. Optional
-* Eigenen parser schreiben
+* Eigenen parser schreiben                                
 * Levelsystem
 
 

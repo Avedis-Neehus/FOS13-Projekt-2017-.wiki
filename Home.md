@@ -10,14 +10,14 @@ Hier steht was schon geschafft ist und was noch getan werden muss.
 
 ## Zu implementieren
 1. Einfach
-* Instanzieren der einfachen Aufgabentypen (wie bei add im code.) (Judith, Josephine)
+* Instanzieren der einfachen Aufgabentypen (wie bei add im code.) (Judith, Maurice)
 * Design der Oberflächenelemente                                  (Leon,Enrique)
 * Aufgabenklasse eine mix_operatoren Methode hinzufügen           (David, Emre)
 
 2. Weniger einfach
-* Reele Zahlen                                                    (Maurice, Emre)
+* Reele Zahlen                                                    (David, Emre)
 * Implementierung der Schwierigkeitsstufen.                       (Maurice, Trotzky)
-* Testsystem                                                      (Judith, Josephine)
+* Testsystem                                                      (Alex, Josi)
 * Time Attack Modus                                               (David, Alex)
 * Anzeigen der Ergebnisse                                         (Enrique, Leon)
 

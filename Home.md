@@ -15,10 +15,10 @@ Hier steht was schon geschafft ist und was noch getan werden muss.
 * Aufgabenklasse eine mix_operatoren Methode hinzufügen           (David, Emre)
 
 2. Weniger einfach
-* Reele Zahlen                                                    (David, Emre)
+* Reele Zahlen                                                    (Maurice, Emre)
 * Implementierung der Schwierigkeitsstufen.                       (Maurice, Trotzky)
 * Testsystem                                                      (Alex, Josi)
-* Time Attack Modus                                               (David, Alex)
+* Time Attack Modus                                               (David, Judith)
 * Anzeigen der Ergebnisse                                         (Enrique, Leon)
 
 3. Komplizierter
